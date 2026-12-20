@@ -1,6 +1,15 @@
 # ContextLup
 
-Most documentation is basically a graveyard of good intentions—it tells you what was built six months ago, and usually poorly. This repo is different. It holds the actual rules, logic, and constraints that drive the system.
+A docs site where every page is also an API. The rules I give AI agents are written once in Markdown, then served to people as pages and to agents as JSON.
+
+**Status:** experiment. **Stack:** Astro, Starlight, TypeScript, Zod. Run it with `npm ci` and `npm run dev` (details at the bottom).
+
+<p>
+  <img src="docs/screenshots/home-1280.png" alt="The ContextLup home page on a laptop: sidebar of rules, a one-line prompt for agents, and the Read the identity button" width="68%">
+  <img src="docs/screenshots/home-390.png" alt="The same home page on a phone" width="21%">
+</p>
+
+Most documentation is basically a graveyard of good intentions. It tells you what was built six months ago, and usually poorly. This repo is different. It holds the actual rules, logic, and constraints that drive the system.
 
 Point an AI at this, and it doesn't just skim a summary. It downloads a complete, functional methodology. (Which means less time arguing with a chatbot about why it shouldn't try to use jQuery).
 
