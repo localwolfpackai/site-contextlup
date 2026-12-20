@@ -219,8 +219,7 @@ button,
   color: var(--sl-color-black);
 }
 
-.sidebar-content a[aria-current='page'],
-a[href='#_top']:focus {
+.sidebar-content a[aria-current='page'] {
   color: var(--sl-color-text-invert);
 }
 
