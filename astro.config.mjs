@@ -26,7 +26,7 @@ export default defineConfig({
     starlight({
       title: 'ContextLup',
       description:
-        'A machine-readable knowledge surface. The Lupo Protocol — served to humans as docs, and to agents as an API.',
+        'A machine-readable knowledge surface. The Lupo Protocol, served to humans as docs and to agents as an API.',
       customCss: ['./src/styles/contextlup.css'],
       // Per-page Open Graph / Twitter image tags, pointed at generated cards.
       routeMiddleware: './src/routeData.ts',
@@ -79,8 +79,9 @@ export default defineConfig({
           items: [{ autogenerate: { directory: 'inventory' } }],
         },
       ],
-      // Quiet, accurate footer.
+      // Quiet, accurate footer. The override adds the Built by Lupo credit.
       credits: false,
+      components: { Footer: './src/components/footer.astro' },
       lastUpdated: true,
     }),
   ],

@@ -1,7 +1,7 @@
 {
   "name": "ContextLup",
   "short_name": "ContextLup",
-  "description": "A machine-readable knowledge surface. The Lupo Protocol — served to humans as docs, and to agents as an API.",
+  "description": "A machine-readable knowledge surface. The Lupo Protocol, served to humans as docs and to agents as an API.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#fafafa",

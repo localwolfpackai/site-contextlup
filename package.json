@@ -2,7 +2,7 @@
   "name": "contextlup",
   "type": "module",
   "version": "1.0.0",
-  "description": "ContextLup — a machine-readable knowledge surface. The Lupo Protocol, served to humans as docs and to agents as an API.",
+  "description": "ContextLup: a machine-readable knowledge surface. The Lupo Protocol, served to humans as docs and to agents as an API.",
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
