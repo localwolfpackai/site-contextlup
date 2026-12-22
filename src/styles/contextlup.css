@@ -212,6 +212,17 @@ button,
   min-width: 44px;
 }
 
+/* The global link color above also hits links that sit on a filled accent
+   background, which hid their labels. Give them back Starlight's own colors. */
+.sl-link-button.primary,
+.sl-link-button.primary:hover {
+  color: var(--sl-color-black);
+}
+
+.sidebar-content a[aria-current='page'] {
+  color: var(--sl-color-text-invert);
+}
+
 dialog,
 [role='dialog'] {
   z-index: var(--z-modal);
